@@ -2,7 +2,7 @@
 
 # Santhosh Pai Hosdurg
 
-### Security Analyst · Python learner · Terminal enthusiast
+### Security Analyst · Go learner · Terminal enthusiast
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-santhosh--pai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santhosh-pai/)
 [![Email](https://img.shields.io/badge/Email-techtuner284@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:techtuner284@gmail.com)
@@ -14,15 +14,16 @@
 
 ## About me
 
-I'm a **Security Analyst at Experion Technologies**. I'm building up my Python so I can automate the repetitive parts of security work and understand the tools I rely on from the inside.
+I'm a **Security Analyst at Experion Technologies**. I'm learning Go so I can build my own security tools and automate the repetitive parts of security work, and understand the tools I rely on from the inside.
 
 - <img src="https://cdn.simpleicons.org/owasp/9ca3af" height="16" align="top" alt="" /> Day job: Security Analyst focusing on Penetration testing and Vulnerability Management at **Experion Technologies** (3.5 years experience in total)
-- <img src="https://cdn.simpleicons.org/python/9ca3af" height="16" align="top" alt="" /> Learning: **Python**, with a focus on scripting and automation for security tasks
+- <img src="https://cdn.simpleicons.org/python/9ca3af" height="16" align="top" alt="" /> Learning: **Go**, with a focus on security tooling (scanners, proxies, fuzzers) and automation
 - <img src="https://cdn.simpleicons.org/archlinux/9ca3af" height="16" align="top" alt="" /> Daily driver: Linux, Neovim and a carefully tuned terminal setup
 - <img src="https://cdn.simpleicons.org/handshake/9ca3af" height="16" align="top" alt="" /> Looking for: security analyst roles
 
 ## Tech & tools
 
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
@@ -30,16 +31,14 @@ I'm a **Security Analyst at Experion Technologies**. I'm building up my Python s
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Public projects
+## Projects
 
 | Project                                                                      | Description                                 | Stack                                                                              |
 | ---------------------------------------------------------------------------- | ------------------------------------------- | ---------------------------------------------------------------------------------- |
 | [**nvim-config**](https://github.com/0xhealer/nvim-config)                   | My complete Neovim configuration            | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?logo=lua&logoColor=white)          |
 | [**dotfiles**](https://github.com/0xhealer/dotfiles)                         | Dotfiles for a reproducible dev environment | ![Shell](https://img.shields.io/badge/-Shell-4EAA25?logo=gnubash&logoColor=white)  |
 | [**Image-Classification**](https://github.com/0xhealer/Image-Classification) | Image classification experiments            | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [**aura.nvim**](https://github.com/0xhealer/aura.nvim)                       | Neovim colorscheme                          | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?logo=lua&logoColor=white)          |
-| [**wryan.nvim**](https://github.com/0xhealer/wryan.nvim)                     | Neovim colorscheme                          | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?logo=lua&logoColor=white)          |
-| [**justblack.nvim**](https://github.com/0xhealer/justblack.nvim)             | Minimal black Neovim colorscheme            | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?logo=lua&logoColor=white)          |
+| [**neovim-colorscheme**](https://github.com/0xhealer/neovim-colorscheme)       | Three dark Neovim colorschemes: aura, justblack, wryan | ![Lua](https://img.shields.io/badge/-Lua-2C2D72?logo=lua&logoColor=white)          |
 | [**exercism-backup**](https://github.com/0xhealer/exercism-backup)           | Solutions from Exercism practice tracks     | Practice                                                                           |
 
 ## GitHub stats
